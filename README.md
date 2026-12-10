@@ -86,15 +86,15 @@ Pazaryerlerinden veri arşivlerine, içerik yönetim sistemlerinden yapay zeka a
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,php&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,php&theme=light" alt="Diller ve çatılar" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp&theme=light" alt="Diller ve çatılar" />
 </picture>
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,mysql,sqlite,linux,docker,git,github,vscode,figma,vercel&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,linux,docker,git,github,vscode,figma,vercel&theme=light" alt="Araçlar" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cmysql%2Csqlite%2Clinux%2Cdocker%2Cgit%2Cgithub%2Cvscode%2Cfigma%2Cvercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python%2Cmysql%2Csqlite%2Clinux%2Cdocker%2Cgit%2Cgithub%2Cvscode%2Cfigma%2Cvercel&theme=light" alt="Araçlar" />
 </picture>
 
 <br/><br/>
